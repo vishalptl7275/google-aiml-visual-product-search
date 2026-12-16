@@ -82,6 +82,5 @@ uvicorn backend_api:app --reload
 ## Author
 
 - **Name:** Vishal Patel
-- **Admission No.:** `24SCSE1180460`
 - **Program:** B.Tech (Computer Science and Engineering), Galgotias University
 - **Internship:** AICTE–EduSkills Virtual Internship Program — Google AI-ML
